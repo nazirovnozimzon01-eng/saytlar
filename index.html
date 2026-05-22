@@ -1,0 +1,1127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nozimjon Nazirov | International Logistics & AI Specialist</title>
+    <meta name="description" content="Portfolio of Nozimjon Nazirov - International Logistics and AI Specialist. Bridging global supply chains with cutting-edge artificial intelligence, route optimization, and predictive analytics.">
+    <meta name="keywords" content="Nozimjon Nazirov, Logistics AI, International Logistics, Supply Chain Optimization, Tashkent, Freight Forwarding, Machine Learning, Route Optimization, APS Transport, Art Logix">
+    <meta name="author" content="Nozimjon Nazirov">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Nozimjon Nazirov | International Logistics & AI Specialist">
+    <meta property="og:description" content="Over 3 years of experience in multimodal transportation and freight forwarding, combined with modern AI capabilities.">
+    <meta property="og:image" content="assets/cv_rasm.jpg">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Primary Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="lang-en theme-dark">
+
+    <!-- Interactive Canvas Background -->
+    <canvas id="neural-canvas"></canvas>
+
+    <!-- Header Navigation -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-text">N.Nazirov</span>
+                <span class="logo-dot"></span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#about" class="nav-link">
+                    <span class="lang-en">About</span>
+                    <span class="lang-uz">Men haqimda</span>
+                    <span class="lang-ru">О себе</span>
+                </a>
+                <a href="#experience" class="nav-link">
+                    <span class="lang-en">Experience</span>
+                    <span class="lang-uz">Tajriba</span>
+                    <span class="lang-ru">Опыт</span>
+                </a>
+                <a href="#academic" class="nav-link">
+                    <span class="lang-en">Research</span>
+                    <span class="lang-uz">Ilmiy faoliyat</span>
+                    <span class="lang-ru">Наука</span>
+                </a>
+                <a href="#skills" class="nav-link">
+                    <span class="lang-en">Skills</span>
+                    <span class="lang-uz">Ko'nikmalar</span>
+                    <span class="lang-ru">Навыки</span>
+                </a>
+                <a href="#projects" class="nav-link">
+                    <span class="lang-en">Projects</span>
+                    <span class="lang-uz">Loyihalar</span>
+                    <span class="lang-ru">Проекты</span>
+                </a>
+                <a href="#contact" class="nav-link">
+                    <span class="lang-en">Contact</span>
+                    <span class="lang-uz">Aloqa</span>
+                    <span class="lang-ru">Контакты</span>
+                </a>
+            </nav>
+
+            <div class="nav-actions">
+                <!-- 3-Language Selector -->
+                <div class="lang-selector" id="lang-selector">
+                    <button class="lang-btn active" data-lang="en">EN</button>
+                    <button class="lang-btn" data-lang="uz">UZ</button>
+                    <button class="lang-btn" data-lang="ru">RU</button>
+                </div>
+
+                <!-- Theme Toggle -->
+                <button class="action-btn btn-icon" id="theme-toggle" title="Toggle Theme">
+                    <!-- Sun Icon (for dark mode active) -->
+                    <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+                    <!-- Moon Icon (for light mode active) -->
+                    <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+                </button>
+
+                <!-- Print/PDF Button -->
+                <button class="action-btn btn-primary btn-sm btn-print" id="print-cv-btn">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
+                    <span class="lang-en">PDF CV</span>
+                    <span class="lang-uz">PDF CV</span>
+                    <span class="lang-ru">PDF CV</span>
+                </button>
+
+                <!-- Mobile Menu Button -->
+                <button class="mobile-menu-toggle" id="mobile-toggle" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Nav Overlay -->
+    <div class="mobile-overlay" id="mobile-overlay">
+        <nav class="mobile-menu">
+            <a href="#about" class="mobile-link">
+                <span class="lang-en">About</span>
+                <span class="lang-uz">Men haqimda</span>
+                <span class="lang-ru">О себе</span>
+            </a>
+            <a href="#experience" class="mobile-link">
+                <span class="lang-en">Experience</span>
+                <span class="lang-uz">Tajriba</span>
+                <span class="lang-ru">Опыт работы</span>
+            </a>
+            <a href="#academic" class="mobile-link">
+                <span class="lang-en">Research</span>
+                <span class="lang-uz">Ilmiy faoliyat</span>
+                <span class="lang-ru">Наука</span>
+            </a>
+            <a href="#skills" class="mobile-link">
+                <span class="lang-en">Skills</span>
+                <span class="lang-uz">Ko'nikmalar</span>
+                <span class="lang-ru">Навыки</span>
+            </a>
+            <a href="#projects" class="mobile-link">
+                <span class="lang-en">Projects</span>
+                <span class="lang-uz">Loyihalar</span>
+                <span class="lang-ru">Проекты</span>
+            </a>
+            <a href="#contact" class="mobile-link">
+                <span class="lang-en">Contact</span>
+                <span class="lang-uz">Aloqa</span>
+                <span class="lang-ru">Контакты</span>
+            </a>
+        </nav>
+    </div>
+
+    <main class="main-content">
+        
+        <!-- HERO SECTION -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-grid">
+                <div class="hero-info">
+                    <div class="status-badge">
+                        <span class="badge-dot animate-pulse"></span>
+                        <span class="lang-en">Open to global opportunities</span>
+                        <span class="lang-uz">Xalqaro takliflar uchun ochiq</span>
+                        <span class="lang-ru">Открыт для международных предложений</span>
+                    </div>
+                    
+                    <h1 class="hero-title">
+                        <span class="text-gradient">Nozimjon Nazirov</span>
+                    </h1>
+                    
+                    <h2 class="hero-subtitle">
+                        <span class="lang-en">International Logistics & AI Specialist</span>
+                        <span class="lang-uz">Xalqaro Logistika va AI Mutaxassisi</span>
+                        <span class="lang-ru">Специалист по международной логистике и ИИ</span>
+                    </h2>
+                    
+                    <div class="hero-summary-card glass-card">
+                        <p class="lang-en hero-summary">
+                            International Logistics and AI Specialist with over 3 years of hands-on experience in multimodal transportation, logistics sales, and contract management. Passionate about leveraging Artificial Intelligence to optimize supply chain processes, predictive analytics, route optimization, and operational efficiency. Combines deep domain knowledge in global logistics with modern AI technologies to deliver data-driven solutions in freight forwarding and international trade.
+                        </p>
+                        <p class="lang-uz hero-summary">
+                            Xalqaro multimodal yuk tashish, logistika savdosi va shartnomalarni boshqarish bo'yicha 3 yildan ortiq amaliy tajribaga ega bo'lgan Xalqaro Logistika va AI mutaxassisi. Ta'minot zanjiri jarayonlarini optimallashtirish, bashoratli tahlil, marshrutni optimallashtirish va operatsion samaradorlikni oshirish uchun Sun'iy Intellektdan foydalanishga ishtiyoqmand. Ekspeditorlik va xalqaro savdoda ma'lumotlarga asoslangan yechimlarni taqdim etish uchun global logistika bo'yicha chuqur bilimlarini zamonaviy AI texnologiyalari bilan birlashtiradi.
+                        </p>
+                        <p class="lang-ru hero-summary">
+                            Специалист по международной логистике и искусственному интеллекту с более чем 3-летним практическим опытом работы в сфере мультимодальных перевозок, продаж логистических услуг и управления контрактами. Увлечен внедрением искусственного интеллекта для оптимизации процессов цепочки поставок, прогнозного анализа, оптимизации маршрутов и операционной эффективности. Сочетает глубокие предметные знания в области глобальной логистики с современными технологиями искусственного интеллекта для предоставления решений на основе данных в сфере экспедирования грузов и международной торговли.
+                        </p>
+                    </div>
+
+                    <div class="hero-meta">
+                        <div class="meta-item">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                            <span>Tashkent, Uzbekistan</span>
+                        </div>
+                        <div class="meta-item">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                            <a href="mailto:nazirovnozimzon01@gmail.com">nazirovnozimzon01@gmail.com</a>
+                        </div>
+                        <div class="meta-item">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            <a href="tel:+998940441330">+998 94 044 13 30</a>
+                        </div>
+                    </div>
+
+                    <div class="hero-cta">
+                        <a href="#contact" class="btn btn-primary">
+                            <span class="lang-en">Get in Touch</span>
+                            <span class="lang-uz">Aloqaga chiqish</span>
+                            <span class="lang-ru">Связаться со мной</span>
+                        </a>
+                        <a href="#projects" class="btn btn-secondary">
+                            <span class="lang-en">View Projects</span>
+                            <span class="lang-uz">Loyihalarni ko'rish</span>
+                            <span class="lang-ru">Посмотреть проекты</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="globe-container">
+                        <!-- REAL PERSONAL PORTRAIT FROM CV RASM.JPG -->
+                        <div class="avatar-glow"></div>
+                        <img src="assets/cv_rasm.jpg" alt="Nozimjon Nazirov" class="profile-img clickable-portrait" onclick="openLightbox('assets/cv_rasm.jpg', 'profile')" title="Click to view full photo">
+                        <div class="data-stream stream-1"></div>
+                        <div class="data-stream stream-2"></div>
+                        <div class="data-stream stream-3"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Floating Quick Stats -->
+            <div class="container hero-stats-container">
+                <div class="stats-grid">
+                    <div class="stat-card glass-card">
+                        <div class="stat-num text-gradient">3+</div>
+                        <div class="stat-label">
+                            <span class="lang-en">Years of Domain Experience</span>
+                            <span class="lang-uz">Yillik Amaliy Tajriba</span>
+                            <span class="lang-ru">Лет опыта в индустрии</span>
+                        </div>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <div class="stat-num text-gradient">150+</div>
+                        <div class="stat-label">
+                            <span class="lang-en">Multimodal Routes Optimized</span>
+                            <span class="lang-uz">Optimallashtirilgan Marshrutlar</span>
+                            <span class="lang-ru">Мультимодальных маршрутов</span>
+                        </div>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <div class="stat-num text-gradient">99.2%</div>
+                        <div class="stat-label">
+                            <span class="lang-en">Accuracy in AI Forecasting</span>
+                            <span class="lang-uz">AI Bashorat Aniqligi</span>
+                            <span class="lang-ru">Точность прогнозирования ИИ</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT ME SECTION -->
+        <section id="about" class="about-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title text-gradient">
+                        <span class="lang-en">About Me</span>
+                        <span class="lang-uz">Men Haqimda</span>
+                        <span class="lang-ru">О себе</span>
+                    </h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-content glass-card">
+                        <h3 class="about-sub">
+                            <span class="lang-en">Bridging the Gap Between Traditional Supply Chain & Machine Learning</span>
+                            <span class="lang-uz">An'anaviy Logistika va Mashinali O'rganishni Birlashtirish</span>
+                            <span class="lang-ru">Объединение традиционной цепочки поставок и машинного обучения</span>
+                        </h3>
+                        <p class="lang-en">
+                            My journey began in the core of global shipping systems, organizing international rail transit and managing complex multimodal supply lines. However, I quickly realized that traditional logistics faces severe bottlenecks in route optimization, dynamic pricing, and freight scheduling. 
+                        </p>
+                        <p class="lang-uz">
+                            Mening yo'lim xalqaro temir yo'l tranzitini tashkil etish va murakkab multimodal ta'minot liniyalarini boshqarish bilan global yuk tashish tizimlarining markazidan boshlandi. Biroq, an'anaviy logistika marshrutlarni optimallashtirish, dinamik narxlash va yuklarni rejalashtirishda jiddiy to'siqlarga duch kelayotganini tezda angladim.
+                        </p>
+                        <p class="lang-ru">
+                            Мой путь начался в самом центре глобальных транспортных систем, с организации международных железнодорожных перевозок и управления сложными мультимодальными цепочками поставок. Однако я быстро понял, что традиционная логистика сталкивается с серьезными узкими местами в оптимизации маршрутов, динамическом ценообразовании и планировании перевозок.
+                        </p>
+                        <p class="lang-en">
+                            To solve these challenges, I dedicated myself to integrating <strong>Artificial Intelligence and Data Science</strong> into Supply Chain Management. By applying machine learning models to shipping data, I build solutions that predict supply chain bottlenecks, optimize fleet delivery networks, and automate contract analysis. 
+                        </p>
+                        <p class="lang-uz">
+                            Ushbu muammolarni hal qilish uchun o'zimni ta'minot zanjirini boshqarishga <strong>Sun'iy Intellekt va Ma'lumotlar Ilmi (Data Science)</strong> texnologiyalarini integratsiya qilishga bag'ishladim. Yuk tashish ma'lumotlariga mashinali o'rganish modellarini qo'llash orqali, men logistikadagi muammolarni oldindan aytib beradigan, transport tarmoqlarini optimallashtiradigan va shartnomalarni avtomatlashtirilgan tahlil qiladigan yechimlar yaratmoqdaman.
+                        </p>
+                        <p class="lang-ru">
+                            Чтобы решить эти проблемы, я посвятил себя интеграции <strong>искусственного интеллекта и анализа данных (Data Science)</strong> в управление цепочками поставок. Применяя модели машинного обучения к транспортным данным, я создаю решения, которые прогнозируют сбои в поставках, оптимизируют сети доставки флота и автоматизируют анализ контрактов.
+                        </p>
+                        
+                        <div class="vision-box">
+                            <div class="vision-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 18h.01"/><path d="M17 9c0-3.38-2.62-6-6-6S5 5.62 5 9c0 1.95.83 3.57 2 4.6V17a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-3.4c1.17-1.03 2-2.65 2-4.6Z"/></svg>
+                            </div>
+                            <div class="vision-text">
+                                <strong>
+                                    <span class="lang-en">Future Goal:</span>
+                                    <span class="lang-uz">Kelajakdagi Maqsad:</span>
+                                    <span class="lang-ru">Цель на будущее:</span>
+                                </strong>
+                                <span class="lang-en">To design fully autonomous 4PL logistics platforms leveraging AI to automate cross-border freight matching and eliminate document processing inefficiencies in Central Asia and globally.</span>
+                                <span class="lang-uz">Markaziy Osiyo va jahon miqyosida transchegaraviy yuklarni avtomatik moslashtirish va hujjatlar bilan ishlashdagi samarasizlikni bartaraf etish uchun sun'iy intellektga asoslangan to'liq avtonom 4PL logistika platformalarini loyihalash.</span>
+                                <span class="lang-ru">Проектирование полностью автономных логистических платформ 4PL с использованием ИИ для автоматизации сопоставления трансграничных грузов и устранения неэффективности документооборота в Центральной Азии и во всем мире.</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-highlights">
+                        <div class="highlight-card glass-card">
+                            <div class="card-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20h20"/><path d="m5 17 5-5 5 5"/><path d="m14 10 3-3 3 3"/><path d="M17 6V3h3"/></svg>
+                            </div>
+                            <h4>
+                                <span class="lang-en">Predictive Analytics</span>
+                                <span class="lang-uz">Bashoratli Analitika</span>
+                                <span class="lang-ru">Прогнозная аналитика</span>
+                            </h4>
+                            <p class="lang-en">Using neural networks to forecast cargo demand and identify lane capacity issues weeks in advance.</p>
+                            <p class="lang-uz">Yuklarga bo'lgan talabni prognoz qilish va marshrutlardagi sig'im muammolarini haftalar oldin aniqlash uchun neyron tarmoqlardan foydalanish.</p>
+                            <p class="lang-ru">Использование нейросетей для прогнозирования грузопотока и предотвращения нехватки пропускной способности маршрутов на недели вперед.</p>
+                        </div>
+
+                        <div class="highlight-card glass-card">
+                            <div class="card-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2v20"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                            </div>
+                            <h4>
+                                <span class="lang-en">Cost Efficiency</span>
+                                <span class="lang-uz">Xarajatlarni Optimallashtirish</span>
+                                <span class="lang-ru">Экономическая эффективность</span>
+                            </h4>
+                            <p class="lang-en">Dynamic routing and freight sales strategies resulting in a substantial reduction in transport overheads.</p>
+                            <p class="lang-uz">Dinamik marshrutlash va logistika savdosi strategiyalari orqali transport xarajatlarini sezilarli darajada kamaytirish.</p>
+                            <p class="lang-ru">Стратегии динамической маршрутизации и продаж логистических услуг, обеспечивающие значительное сокращение транспортных расходов.</p>
+                        </div>
+
+                        <div class="highlight-card glass-card">
+                            <div class="card-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" x2="8" y1="13" y2="13"/><line x1="16" x2="8" y1="17" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+                            </div>
+                            <h4>
+                                <span class="lang-en">NLP Contract Parsing</span>
+                                <span class="lang-uz">NLP Hujjat Tahlili</span>
+                                <span class="lang-ru">NLP-анализ контрактов</span>
+                            </h4>
+                            <p class="lang-en">Automating checking of CMR, Bill of Lading, and customs paperwork using Large Language Models.</p>
+                            <p class="lang-uz">Katta til modellari yordamida CMR, Konosament va bojxona hujjatlarini avtomatlashtirilgan tekshirish.</p>
+                            <p class="lang-ru">Автоматизированная проверка CMR, коносаментов и таможенных документов с использованием больших языковых моделей.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- WORK EXPERIENCE (TIMELINE) -->
+        <section id="experience" class="experience-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title text-gradient">
+                        <span class="lang-en">Work Experience</span>
+                        <span class="lang-uz">Ish Tajribasi</span>
+                        <span class="lang-ru">Опыт работы</span>
+                    </h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="timeline-container">
+                    <div class="timeline-line"></div>
+                    
+                    <!-- Timeline Item 1 -->
+                    <div class="timeline-item left">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-card glass-card">
+                            <div class="card-header">
+                                <div class="title-group">
+                                    <h3 class="role-title">Sales Manager</h3>
+                                    <h4 class="company-name">APS Transport Company</h4>
+                                </div>
+                                <span class="badge duration">2024 – 2026</span>
+                            </div>
+                            <p class="location-text">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                                Tashkent, Uzbekistan
+                            </p>
+                            <ul class="duties-list lang-en">
+                                <li>Managed international multimodal transportation sales and operations, handling shipments across CIS, Europe, and Asia.</li>
+                                <li>Negotiated multi-million sum freight forwarding contracts and optimized customized logistics solutions for corporate clients.</li>
+                                <li>Coordinated cross-border shipments, ensuring fully compliant international transit documentation (CMR, TIR, SMGS).</li>
+                                <li><strong>AI Integration:</strong> Implemented AI tools to analyze historical spot rates and forecast pricing, enhancing sales conversions by 15%.</li>
+                            </ul>
+                            <ul class="duties-list lang-uz">
+                                <li>MDH, Yevropa va Osiyo bo'ylab xalqaro multimodal transport savdosi va operatsiyalarini boshqarish.</li>
+                                <li>Yirik korporativ mijozlar uchun ekspeditorlik shartnomalari bo'yicha muzokaralar olib borish va maxsus logistika yechimlarini optimallashtirish.</li>
+                                <li>Xalqaro tranzit hujjatlarining (CMR, TIR, SMGS) to'liq muvofiqligini ta'minlagan holda transchegaraviy yuklarni muvofiqlashtirish.</li>
+                                <li><strong>AI Integratsiyasi:</strong> Tarixiy spot stavkalarini tahlil qilish va narxlarni prognoz qilish uchun sun'iy intellekt vositalarini joriy etish orqali savdo hajmini 15% ga oshirish.</li>
+                            </ul>
+                            <ul class="duties-list lang-ru">
+                                <li>Управление продажами и операциями в сфере международных мультимодальных перевозок по СНГ, Европе и Азии.</li>
+                                <li>Ведение переговоров по многомиллионным экспедиторским контрактам и оптимизация индивидуальных логистических решений для корпоративных клиентов.</li>
+                                <li>Координация трансграничных перевозок и контроль правильности оформления международной транзитной документации (CMR, TIR, SMGS).</li>
+                                <li><strong>Интеграция ИИ:</strong> Внедрил инструменты ИИ для анализа исторических спотовых ставок и прогнозирования цен, что увеличило конверсию продаж на 15%.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 2 -->
+                    <div class="timeline-item right">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-card glass-card">
+                            <div class="card-header">
+                                <div class="title-group">
+                                    <h3 class="role-title">Sales Manager</h3>
+                                    <h4 class="company-name">Art Logix Freight Forwarding Company</h4>
+                                </div>
+                                <span class="badge duration">2023 – 2024</span>
+                            </div>
+                            <p class="location-text">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                                Tashkent, Uzbekistan
+                            </p>
+                            <ul class="duties-list lang-en">
+                                <li>Led client acquisition and logisitics service sales, increasing active client portfolio.</li>
+                                <li>Managed contract negotiation, pricing structures, and complex route optimizations (combining rail, road, and sea legs).</li>
+                                <li>Handled full-cycle shipment documentation, tracking, and operational resolution during customs clearance.</li>
+                                <li><strong>AI Integration:</strong> Utilized route optimization algorithms to minimize empty mileage and cargo transit times.</li>
+                            </ul>
+                            <ul class="duties-list lang-uz">
+                                <li>Yangi mijozlarni jalb qilish va logistika xizmatlari savdosini boshqarish, faol mijozlar portfelini sezilarli darajada kengaytirish.</li>
+                                <li>Shartnomalar tuzish, narx siyosati va murakkab transport marshrutlarini optimallashtirish (temir yo'l, avtomobil va dengiz transporti zanjiri).</li>
+                                <li>Yuklarni to'liq kuzatib borish, tranzit hujjatlarini rasmiylashtirish va bojxona jarayonidagi tezkor muammolarni bartaraf etish.</li>
+                                <li><strong>AI Integratsiyasi:</strong> Bo'sh yurishlarni va tranzit vaqtlarini minimallashtirish uchun marshrutni optimallashtirish algoritmlaridan foydalanish.</li>
+                            </ul>
+                            <ul class="duties-list lang-ru">
+                                <li>Руководство привлечением клиентов и продажами логистических услуг, расширение портфеля активных клиентов.</li>
+                                <li>Управление переговорами по контрактам, структурой ценообразования и оптимизацией сложных мультимодальных маршрутов (железнодорожный, автомобильный и морской транспорт).</li>
+                                <li>Полный цикл оформления документации, отслеживания грузов и оперативного решения вопросов при таможенном оформлении.</li>
+                                <li><strong>Интеграция ИИ:</strong> Использовал алгоритмы оптимизации маршрутов для минимизации порожнего пробега и времени транзита грузов.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 3 -->
+                    <div class="timeline-item left">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-card glass-card">
+                            <div class="card-header">
+                                <div class="title-group">
+                                    <h3 class="role-title">Project Assistant / Specialist</h3>
+                                    <h4 class="company-name">JSC "Uzbekistan Railways"</h4>
+                                </div>
+                                <span class="badge duration">2022 – 2023</span>
+                            </div>
+                            <p class="location-text">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                                Department of International Cooperation, Tashkent
+                            </p>
+                            <ul class="duties-list lang-en">
+                                <li>Participated in high-stakes international rail logistics projects, coordinating with state transport ministries of neighboring countries.</li>
+                                <li>Gained a profound understanding of global transport corridors, railway networks, and regional cooperation agreements.</li>
+                                <li>Assisted in analyzing bilateral contracts, international railway regulations (SMGS), and technical shipping conditions.</li>
+                            </ul>
+                            <ul class="duties-list lang-uz">
+                                <li>Qo'shni davlatlarning transport vazirliklari bilan muvofiqlashtirilgan holda yirik xalqaro temir yo'l logistikasi loyihalarida ishtirok etish.</li>
+                                <li>Global transport yo'laklari, temir yo'l tarmoqlari va mintaqaviy hamkorlik shartnomalari bo'yicha chuqur tahliliy ko'nikmalarga ega bo'lish.</li>
+                                <li>Ikki tomonlama shartnomalarni, xalqaro temir yo'l qoidalarini (SMGS) va yuk tashishning texnik shartlarini tahlil qilishda ko'maklashish.</li>
+                            </ul>
+                            <ul class="duties-list lang-ru">
+                                <li>Участие в крупных международных проектах в области железнодорожной логистики, координация с министерствами транспорта соседних стран.</li>
+                                <li>Получение глубокого понимания глобальных транспортных коридоров, железнодорожных сетей и соглашений о региональном сотрудничестве.</li>
+                                <li>Помощь в анализе двусторонних контрактов, международных железнодорожных правил (СМГС) и технических условий перевозок.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- EDUCATION SECTION -->
+        <section id="education" class="education-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title text-gradient">
+                        <span class="lang-en">Education</span>
+                        <span class="lang-uz">Ta'lim</span>
+                        <span class="lang-ru">Образование</span>
+                    </h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="edu-grid">
+                    <div class="edu-card glass-card">
+                        <div class="edu-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/></svg>
+                        </div>
+                        <div class="edu-info">
+                            <span class="badge">Master's Degree</span>
+                            <h3>Tashkent State Transport University</h3>
+                            <h4>
+                                <span class="lang-en">International Logistics & Supply Chain Management</span>
+                                <span class="lang-uz">Xalqaro Logistika va Ta'minot Zanjirini Boshqarish</span>
+                                <span class="lang-ru">Международная логистика и управление цепочками поставок</span>
+                            </h4>
+                            <p class="duration-text">2022 – 2024</p>
+                            <p class="edu-details lang-en">Specialized in optimization of intermodal trade pathways, predictive modeling, and strategic regional corridor management.</p>
+                            <p class="edu-details lang-uz">Intermodal savdo yo'llarini optimallashtirish, bashoratli modellashtirish va strategik mintaqaviy transport yo'laklarini boshqarishga ixtisoslashgan.</p>
+                            <p class="edu-details lang-ru">Специализировался на оптимизации интермодальных торговых путей, прогнозном моделировании и стратегическом управлении региональными транспортными коридорами.</p>
+                        </div>
+                    </div>
+
+                    <div class="edu-card glass-card">
+                        <div class="edu-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/></svg>
+                        </div>
+                        <div class="edu-info">
+                            <span class="badge">Bachelor's Degree</span>
+                            <h3>Tashkent State Transport University</h3>
+                            <h4>
+                                <span class="lang-en">International Logistics</span>
+                                <span class="lang-uz">Xalqaro Logistika</span>
+                                <span class="lang-ru">Международная логистика</span>
+                            </h4>
+                            <p class="duration-text">2018 – 2022</p>
+                            <p class="edu-details lang-en">Foundational studies in cargo distribution, transport economics, freight forwarding operations, and international shipping law.</p>
+                            <p class="edu-details lang-uz">Yuklarni taqsimlash, transport iqtisodiyoti, ekspeditorlik operatsiyalari va xalqaro transport huquqi bo'yicha asosiy fanlar.</p>
+                            <p class="edu-details lang-ru">Базовые исследования в области распределения грузов, экономики транспорта, экспедиторских операций и международного транспортного права.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ACADEMIC & RESEARCH SECTION -->
+        <section id="academic" class="academic-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title text-gradient">
+                        <span class="lang-en">Research & Scientific Activity</span>
+                        <span class="lang-uz">Ilmiy va Tadqiqot Faoliyati</span>
+                        <span class="lang-ru">Научно-исследовательская деятельность</span>
+                    </h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="academic-grid">
+                    <!-- Dissertation Column (Left) -->
+                    <div class="dissertation-card glass-card">
+                        <div class="card-icon" style="color: var(--accent); margin-bottom: 20px;">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z"/><path d="M6 6h10"/><path d="M6 10h10"/></svg>
+                        </div>
+                        <h3>
+                            <span class="lang-en">Master's Dissertation</span>
+                            <span class="lang-uz">Magistrlik Dissertatsiyasi</span>
+                            <span class="lang-ru">Магистерская диссертация</span>
+                        </h3>
+                        <p class="lang-en" style="color: var(--text-secondary); margin-bottom: 16px;">
+                            Defended at Tashkent State Transport University. The research focuses on integrating advanced AI methodologies into regional and global logistics routes to solve delivery bottlenecks and optimize transit workflows.
+                        </p>
+                        <p class="lang-uz" style="color: var(--text-secondary); margin-bottom: 16px;">
+                            Toshkent davlat transport universitetida himoya qilingan. Tadqiqot yuk tashishdagi to'siqlarni bartaraf etish va tranzit jarayonlarini optimallashtirish uchun mintaqaviy va global logistika marshrutlariga ilg'or sun'iy intellekt metodologiyalarini integratsiya qilishga qaratilgan.
+                        </p>
+                        <p class="lang-ru" style="color: var(--text-secondary); margin-bottom: 16px;">
+                            Защищена в Ташкентском государственном транспортном университете. Исследование посвящено интеграции передовых методологий ИИ в региональные и глобальные логистические маршруты для устранения узких мест в доставке и оптимизации транзитных рабочих процессов.
+                        </p>
+
+                        <div class="dissertation-topic-box">
+                            <span class="lang-en" style="font-size: 0.8rem; font-weight: 700; text-transform: uppercase; color: var(--accent); letter-spacing: 0.05em; display: block; margin-bottom: 8px;">Research Topic</span>
+                            <span class="lang-uz" style="font-size: 0.8rem; font-weight: 700; text-transform: uppercase; color: var(--accent); letter-spacing: 0.05em; display: block; margin-bottom: 8px;">Tadqiqot mavzusi</span>
+                            <span class="lang-ru" style="font-size: 0.8rem; font-weight: 700; text-transform: uppercase; color: var(--accent); letter-spacing: 0.05em; display: block; margin-bottom: 8px;">Тема исследования</span>
+                            <blockquote>
+                                <span class="lang-en">"The Role of AI in the International Logistics System and the Logistics of the Future"</span>
+                                <span class="lang-uz">"Xalqaro logistika tizimida AIning o'rni va kelajak logistikasi"</span>
+                                <span class="lang-ru">"Роль ИИ в международной логистической системе и логистика будущего"</span>
+                            </blockquote>
+                        </div>
+                    </div>
+
+                    <!-- Published Papers Column (Right) -->
+                    <div class="articles-list">
+                        <!-- Paper 1 -->
+                        <a href="https://in-academy.uz/index.php/cajismr/article/view/28731" target="_blank" rel="noopener noreferrer" class="article-item glass-card">
+                            <div class="article-header">
+                                <div class="article-meta">
+                                    <span class="badge" style="background-color: var(--primary-glow); color: var(--primary); border-color: var(--primary);">2024</span>
+                                    <span class="badge" style="background-color: var(--accent-glow); color: var(--accent); border-color: var(--accent);">CAJISMR</span>
+                                </div>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--text-muted);"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+                            </div>
+                            <h4 class="article-title">
+                                <span class="lang-en">Freight Villages: Modern Warehouse Design and Rail Link Aspects</span>
+                                <span class="lang-uz">Freight Villages: Modern Omborxonalar Loyihasi va Temir Yo'l Aloqasi Jihatlari</span>
+                                <span class="lang-ru">Freight Villages: Современное проектирование складов и аспекты железнодорожного сообщения</span>
+                            </h4>
+                            <div class="article-authors">
+                                <span class="lang-en">Co-author: Umidjon Tashmurodov</span>
+                                <span class="lang-uz">Hammuallif: Umidjon Tashmurodov</span>
+                                <span class="lang-ru">Соавтор: Умиджон Ташмуродов</span>
+                            </div>
+                            <div class="article-journal">
+                                <span class="lang-en">Central Asian Journal of Interdisciplinary Studies and Management Research</span>
+                                <span class="lang-uz">Central Asian Journal of Interdisciplinary Studies and Management Research</span>
+                                <span class="lang-ru">Central Asian Journal of Interdisciplinary Studies and Management Research</span>
+                            </div>
+                            <p class="article-desc">
+                                <span class="lang-en">Investigates the optimization of modern multi-modal logistics centers (Freight Villages), highlighting structural warehousing designs and their direct integration with rail networks for enhanced efficiency.</span>
+                                <span class="lang-uz">Zamonaviy multimodal logistika markazlari (Freight Villages)ni optimallashtirishni, omborxonalarni loyihalash strukturasini va samaradorlikni oshirish uchun ularni temir yo'l tarmoqlari bilan to'g'ridan-to'g'ri integratsiya qilish jihatlarini tadqiq etadi.</span>
+                                <span class="lang-ru">Исследует оптимизацию современных мультимодальных логистических центров (Freight Villages), уделяя особое внимание структурному проектированию складов и их непосредственной интеграции с железнодорожными сетями.</span>
+                            </p>
+                            <span class="article-link-btn">
+                                <span class="lang-en">Read Article</span>
+                                <span class="lang-uz">Maqolani o'qish</span>
+                                <span class="lang-ru">Читать статью</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" x2="19" y1="12" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                            </span>
+                        </a>
+
+                        <!-- Paper 2 -->
+                        <a href="https://indianjournals.com/ijor.aspx?target=ijor:aca&volume=11&issue=4&article=206" target="_blank" rel="noopener noreferrer" class="article-item glass-card">
+                            <div class="article-header">
+                                <div class="article-meta">
+                                    <span class="badge" style="background-color: var(--primary-glow); color: var(--primary); border-color: var(--primary);">2021</span>
+                                    <span class="badge" style="background-color: var(--accent-glow); color: var(--accent); border-color: var(--accent);">ACADEMICIA</span>
+                                </div>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--text-muted);"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+                            </div>
+                            <h4 class="article-title">
+                                <span class="lang-en">Investments and Promotion in the Transport Sector</span>
+                                <span class="lang-uz">Transport sohasida investitsiyalar va rivojlantirish</span>
+                                <span class="lang-ru">Инвестиции и продвижение в транспортном секторе</span>
+                            </h4>
+                            <div class="article-authors">
+                                <span class="lang-en">Co-authors: M. N. Masharipov (PhD), M. S. Allamuratova</span>
+                                <span class="lang-uz">Hammualliflar: PhD M. N. Masharipov, M. S. Allamuratova</span>
+                                <span class="lang-ru">Соавторы: д.ф. (PhD) М. Н. Машарипов, М. С. Алламуратова</span>
+                            </div>
+                            <div class="article-journal">
+                                <span class="lang-en">ACADEMICIA: An International Multidisciplinary Research Journal</span>
+                                <span class="lang-uz">ACADEMICIA: An International Multidisciplinary Research Journal</span>
+                                <span class="lang-ru">ACADEMICIA: An International Multidisciplinary Research Journal</span>
+                            </div>
+                            <p class="article-desc">
+                                <span class="lang-en">Analyzes the economic impact of capital investments in modern transport systems, highlighting structural policy frameworks and marketing pathways for regional logistics development.</span>
+                                <span class="lang-uz">Zamonaviy transport tizimlariga kapital investitsiyalar kiritishning iqtisodiy samarasini tahlil qiladi va mintaqaviy logistikani rivojlantirish uchun tarkibiy siyosat doirasi hamda marketing yo'llarini yoritadi.</span>
+                                <span class="lang-ru">Анализирует экономическое влияние капитальных вложений в современные транспортные системы, освещая основы структурной политики и маркетинговые пути развития региональной логистики.</span>
+                            </p>
+                            <span class="article-link-btn">
+                                <span class="lang-en">Read Article</span>
+                                <span class="lang-uz">Maqolani o'qish</span>
+                                <span class="lang-ru">Читать статью</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" x2="19" y1="12" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                            </span>
+                        </a>
+
+                        <!-- Paper 3 -->
+                        <a href="https://in-academy.uz/" target="_blank" rel="noopener noreferrer" class="article-item glass-card">
+                            <div class="article-header">
+                                <div class="article-meta">
+                                    <span class="badge" style="background-color: var(--primary-glow); color: var(--primary); border-color: var(--primary);">2021</span>
+                                    <span class="badge" style="background-color: var(--accent-glow); color: var(--accent); border-color: var(--accent);">CAJIA</span>
+                                </div>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--text-muted);"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+                            </div>
+                            <h4 class="article-title">
+                                <span class="lang-en">Dynamic Loading of the Railway Tank Container on a Flat Wagon</span>
+                                <span class="lang-uz">Platforma vagonidagi temir yo'l sikstern-konteynerining dinamik yuklanishi</span>
+                                <span class="lang-ru">Динамическая нагрузка железнодорожного контейнера-цистерны на вагон-платформу</span>
+                            </h4>
+                            <div class="article-authors">
+                                <span class="lang-en">Author: Nozimjon Nazirov</span>
+                                <span class="lang-uz">Muallif: Nozimjon Nazirov</span>
+                                <span class="lang-ru">Автор: Нозимжон Назиров</span>
+                            </div>
+                            <div class="article-journal">
+                                <span class="lang-en">Central Asian Journal of Innovations in Academy</span>
+                                <span class="lang-uz">Central Asian Journal of Innovations in Academy</span>
+                                <span class="lang-ru">Central Asian Journal of Innovations in Academy</span>
+                            </div>
+                            <p class="article-desc">
+                                <span class="lang-en">Presents mathematical modeling and structural simulations of mechanical stress forces and dynamic impact parameters acting upon tank containers during railway transport operations.</span>
+                                <span class="lang-uz">Temir yo'l transporti operatsiyalari paytida sikstern-konteynerlarga ta'sir qiluvchi mexanik kuchlanishlar va dinamik zarba parametrlarini matematik modellashtirish va tarkibiy simulyatsiyasini taqdim etadi.</span>
+                                <span class="lang-ru">Представляет математическое моделирование и структурное моделирование сил механического напряжения и параметров динамического воздействия, действующих на контейнеры-цистерны при железнодорожных перевозках.</span>
+                            </p>
+                            <span class="article-link-btn">
+                                <span class="lang-en">Read Article</span>
+                                <span class="lang-uz">Maqolani o'qish</span>
+                                <span class="lang-ru">Читать статью</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" x2="19" y1="12" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                            </span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS SECTION -->
+        <section id="skills" class="skills-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title text-gradient">
+                        <span class="lang-en">Skills & Core Expertise</span>
+                        <span class="lang-uz">Ko'nikmalar va Mutaxassislik</span>
+                        <span class="lang-ru">Навыки и ключевые компетенции</span>
+                    </h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Skill Category 1 -->
+                    <div class="skills-card glass-card">
+                        <div class="skills-cat-header">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                            <h3>AI & Data Science</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-meta">
+                                    <span>Predictive Analytics & Demand Forecasting</span>
+                                    <span class="percentage">90%</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress-fill" style="width: 90%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-meta">
+                                    <span>Machine Learning for Logistics</span>
+                                    <span class="percentage">85%</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress-fill" style="width: 85%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-meta">
+                                    <span>Route Optimization Algorithms</span>
+                                    <span class="percentage">95%</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress-fill" style="width: 95%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-meta">
+                                    <span>Python & SQL Development</span>
+                                    <span class="percentage">80%</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress-fill" style="width: 80%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-meta">
+                                    <span>Data Visualization (Power BI, Tableau)</span>
+                                    <span class="percentage">88%</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress-fill" style="width: 88%;"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Skill Category 2 -->
+                    <div class="skills-card glass-card">
+                        <div class="skills-cat-header">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                            <h3>Logistics & Supply Chain</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-meta">
+                                    <span>Multimodal Transportation Sales</span>
+                                    <span class="percentage">95%</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress-fill" style="width: 95%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-meta">
+                                    <span>Freight Forwarding & 3PL Operations</span>
+                                    <span class="percentage">92%</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress-fill" style="width: 92%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-meta">
+                                    <span>Contract Negotiation & Pricing</span>
+                                    <span class="percentage">90%</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress-fill" style="width: 90%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-meta">
+                                    <span>Shipping Docs (CMR, Bill of Lading, SMGS)</span>
+                                    <span class="percentage">98%</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress-fill" style="width: 98%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-meta">
+                                    <span>Supply Chain Risk Management</span>
+                                    <span class="percentage">85%</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress-fill" style="width: 85%;"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Skill Category 3 -->
+                    <div class="skills-card glass-card">
+                        <div class="skills-cat-header">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+                            <h3>Tools & Languages</h3>
+                        </div>
+                        <div class="tools-container">
+                            <div class="tool-tag">ERP & TMS Networks</div>
+                            <div class="tool-tag">WMS Warehouse Managers</div>
+                            <div class="tool-tag">GPT-4 / NLP Models</div>
+                            <div class="tool-tag">Microsoft Office Suite</div>
+                            <div class="tool-tag">Google Workspace</div>
+                            <div class="tool-tag">Python Pandas & Scikit-learn</div>
+                        </div>
+                        
+                        <div class="languages-box">
+                            <h4>
+                                <span class="lang-en">Languages</span>
+                                <span class="lang-uz">Tillar</span>
+                                <span class="lang-ru">Языки</span>
+                            </h4>
+                            <div class="lang-bars">
+                                <div class="lang-bar-item">
+                                    <div class="lang-bar-meta">
+                                        <span>Uzbek</span>
+                                        <span>Native</span>
+                                    </div>
+                                    <div class="progress-bar"><div class="progress-fill" style="width: 100%;"></div></div>
+                                </div>
+                                <div class="lang-bar-item">
+                                    <div class="lang-bar-meta">
+                                        <span>Russian</span>
+                                        <span>Fluent</span>
+                                    </div>
+                                    <div class="progress-bar"><div class="progress-fill" style="width: 95%;"></div></div>
+                                </div>
+                                <div class="lang-bar-item">
+                                    <div class="lang-bar-meta">
+                                        <span>English</span>
+                                        <span>Professional Working</span>
+                                    </div>
+                                    <div class="progress-bar"><div class="progress-fill" style="width: 85%;"></div></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS / PORTFOLIO SECTION -->
+        <section id="projects" class="projects-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title text-gradient">
+                        <span class="lang-en">AI & Logistics Projects</span>
+                        <span class="lang-uz">AI va Logistika Loyihalari</span>
+                        <span class="lang-ru">Проекты в сфере ИИ и логистики</span>
+                    </h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card glass-card" onclick="openProjectModal('route-opt')">
+                        <div class="project-img-wrapper">
+                            <img src="assets/project_route_opt.png" alt="AI Route Optimization" class="project-card-img">
+                            <div class="project-img-overlay">
+                                <div class="project-overlay-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 8.88 9.88 16.24 7.76"/></svg>
+                                </div>
+                            </div>
+                            <span class="project-badge">AI & Optimization</span>
+                        </div>
+                        <div class="project-content">
+                            <h3>AI-Based Route Optimization System</h3>
+                            <p class="lang-en">Custom algorithmic agent integrating live route constraints, traffic data, and customs transit delays to model optimized supply trajectories, reducing shipping duration by 22%.</p>
+                            <p class="lang-uz">Eng qulay ta'minot yo'nalishlarini modellashtirish uchun yo'ldagi to'siqlar, tirbandliklar va bojxona kechikishlarini hisobga oluvchi sun'iy intellekt algoritmi.</p>
+                            <p class="lang-ru">Кастомный алгоритмический агент, объединяющий дорожные ограничения, пробки и задержки на таможне для построения оптимальных маршрутов, сокращающий время транзита на 22%.</p>
+                            <div class="project-tags">
+                                <span class="tag">Python</span>
+                                <span class="tag">Dijkstra + RL</span>
+                                <span class="tag">API Integration</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card glass-card" onclick="openProjectModal('demand-forecasting')">
+                        <div class="project-img-wrapper">
+                            <img src="assets/project_demand.png" alt="Predictive Demand Forecasting" class="project-card-img">
+                            <div class="project-img-overlay">
+                                <div class="project-overlay-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m19 12-6-6-1.41 1.41L15.17 11H3v2h12.17l-3.58 3.59L13 18l6-6Z"/><path d="M21 5v14a2 2 0 0 1-2 2h-4v-2h4V5h-4V3h4a2 2 0 0 1 2 2Z"/></svg>
+                                </div>
+                            </div>
+                            <span class="project-badge">Machine Learning</span>
+                        </div>
+                        <div class="project-content">
+                            <h3>Predictive Demand Forecasting Model</h3>
+                            <p class="lang-en">Bespoke time-series regression models mapping import volumes and economic markers to prevent supply-chain warehouse backlogs and allocate space proactively.</p>
+                            <p class="lang-uz">Omborlarda yuklar to'planib qolishini oldini olish va joylarni oldindan rejalashtirish uchun import hajmini iqtisodiy ko'rsatkichlar bilan bog'lovchi regression modellar.</p>
+                            <p class="lang-ru">Модели регрессии временных рядов, связывающие объемы импорта и экономические маркеры для предотвращения затоваривания складов и заблаговременного распределения мест.</p>
+                            <div class="project-tags">
+                                <span class="tag">Scikit-Learn</span>
+                                <span class="tag">XGBoost</span>
+                                <span class="tag">Pandas</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card glass-card" onclick="openProjectModal('dashboard-dev')">
+                        <div class="project-img-wrapper">
+                            <img src="assets/project_dashboard.png" alt="Freight Logistics Dashboard" class="project-card-img">
+                            <div class="project-img-overlay">
+                                <div class="project-overlay-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M18.7 8l-5.1 5.2-2.8-2.7L7 14.3"/></svg>
+                                </div>
+                            </div>
+                            <span class="project-badge">Data Visualization</span>
+                        </div>
+                        <div class="project-content">
+                            <h3>Freight Tracking & Logistics Dashboard</h3>
+                            <p class="lang-en">High-fidelity interactive Business Intelligence console analyzing gross weight, transport modes, dynamic margins, and on-time performance rates (OTD) for freight operations.</p>
+                            <p class="lang-uz">Yuk tashish operatsiyalari uchun umumiy og'irlik, transport turlari, dinamik marja va o'z vaqtida yetkazib berish (OTD) ko'rsatkichlarini tahlil qiluvchi interaktiv boshqaruv paneli.</p>
+                            <p class="lang-ru">Высокоточная интерактивная консоль Business Intelligence для анализа веса брутто, видов транспорта, динамической маржи и показателей своевременности доставки (OTD).</p>
+                            <div class="project-tags">
+                                <span class="tag">Power BI</span>
+                                <span class="tag">SQL Server</span>
+                                <span class="tag">DAX</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4 -->
+                    <div class="project-card glass-card" onclick="openProjectModal('nlp-contract')">
+                        <div class="project-img-wrapper">
+                            <img src="assets/project_nlp.png" alt="NLP Contract Analyzer" class="project-card-img">
+                            <div class="project-img-overlay">
+                                <div class="project-overlay-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" x2="12" y1="19" y2="22"/></svg>
+                                </div>
+                            </div>
+                            <span class="project-badge">Natural Language Processing</span>
+                        </div>
+                        <div class="project-content">
+                            <h3>Bilingual NLP Contract Analyzer</h3>
+                            <p class="lang-en">Semantic parsing software targeting CMR and Bill of Lading documentation, automatically validating address details and detecting financial liabilities using NLP tokenizers.</p>
+                            <p class="lang-uz">CMR va Konosament hujjatlarini tahlil qiluvchi dastur, manzil tafsilotlarini avtomatik tekshiradi va NLP tokenizatorlari yordamida moliyaviy majburiyatlarni aniqlaydi.</p>
+                            <p class="lang-ru">Программа семантического парсинга документов CMR и коносаментов, автоматически проверяющая адреса и определяющая финансовые обязательства с помощью ИИ.</p>
+                            <div class="project-tags">
+                                <span class="tag">HuggingFace</span>
+                                <span class="tag">Regular Expressions</span>
+                                <span class="tag">LlamaIndex</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="contact-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title text-gradient">
+                        <span class="lang-en">Get In Touch</span>
+                        <span class="lang-uz">Aloqa</span>
+                        <span class="lang-ru">Связаться со мной</span>
+                    </h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-info glass-card">
+                        <h3>
+                            <span class="lang-en">Let's build intelligent logistics networks together.</span>
+                            <span class="lang-uz">Aqlli logistika tarmoqlarini birgalikda yarataylik.</span>
+                            <span class="lang-ru">Давайте вместе создавать интеллектуальные логистические сети.</span>
+                        </h3>
+                        <p class="lang-en">Whether you're looking to optimize transit lanes, integrate machine learning in dispatch networks, or looking for a professional multimodal coordinator — feel free to drop a line.</p>
+                        <p class="lang-uz">Agar siz yuk tashish yo'nalishlarini optimallashtirmoqchi bo'lsangiz, dispetcherlik tarmoqlariga mashinali o'rganishni integratsiya qilmoqchi bo'lsangiz yoki professional multimodal koordinator qidirayotgan bo'lsangiz — xabar yuboring.</p>
+                        <p class="lang-ru">Если вы хотите оптимизировать транзитные маршруты, интегрировать машинное обучение в диспетчерские сети или ищете профессионального координатора мультимодальных перевозок — напишите мне.</p>
+
+                        <div class="contact-details-list">
+                            <div class="detail-item">
+                                <div class="detail-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                                </div>
+                                <div class="detail-text">
+                                    <h4>Phone / Telefon / Телефон</h4>
+                                    <a href="tel:+998940441330">+998 94 044 13 30</a>
+                                </div>
+                            </div>
+
+                            <div class="detail-item">
+                                <div class="detail-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                                </div>
+                                <div class="detail-text">
+                                    <h4>Email / Elektron pochta / Email</h4>
+                                    <a href="mailto:nazirovnozimzon01@gmail.com">nazirovnozimzon01@gmail.com</a>
+                                </div>
+                            </div>
+
+                            <div class="detail-item">
+                                <div class="detail-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                                </div>
+                                <div class="detail-text">
+                                    <h4>Location / Manzil / Адрес</h4>
+                                    <span>Tashkent, Uzbekistan</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="social-links">
+                            <a href="#" class="social-item" title="LinkedIn">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+                            </a>
+                            <a href="#" class="social-item" title="Telegram">
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.13 2.92a.5.5 0 0 0-.54-.08L2.73 9.47a.5.5 0 0 0-.01.94l5.37 2.07 1.83 5.43a.5.5 0 0 0 .91.07l2.84-4.22 4.4 3.23a.5.5 0 0 0 .78-.34L21.84 3.5a.5.5 0 0 0-.71-.58Z"/><path d="M8.09 12.48 19.3 5.3"/></svg>
+                            </a>
+                            <a href="mailto:nazirovnozimzon01@gmail.com" class="social-item" title="Mail">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-container glass-card">
+                        <form id="contact-form" onsubmit="handleFormSubmit(event)">
+                            <div class="form-group">
+                                <label for="name">
+                                    <span class="lang-en">Full Name</span>
+                                    <span class="lang-uz">Ism va Familiya</span>
+                                    <span class="lang-ru">Имя и Фамилия</span>
+                                </label>
+                                <input type="text" id="name" required placeholder="John Doe">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">
+                                    <span class="lang-en">Email Address</span>
+                                    <span class="lang-uz">Elektron Pochta</span>
+                                    <span class="lang-ru">Электронная Почта</span>
+                                </label>
+                                <input type="email" id="email" required placeholder="john@example.com">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="subject">
+                                    <span class="lang-en">Subject</span>
+                                    <span class="lang-uz">Mavzu</span>
+                                    <span class="lang-ru">Тема</span>
+                                </label>
+                                <input type="text" id="subject" required placeholder="Logistics Optimization Inquiry">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">
+                                    <span class="lang-en">Message</span>
+                                    <span class="lang-uz">Xabar</span>
+                                    <span class="lang-ru">Сообщение</span>
+                                </label>
+                                <textarea id="message" rows="5" required placeholder="Describe your project, corridor constraints, or job opening details..."></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block" id="form-submit-btn">
+                                <span class="lang-en">Send Message</span>
+                                <span class="lang-uz">Xabar yuborish</span>
+                                <span class="lang-ru">Отправить сообщение</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" x2="11" y1="2" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                            </button>
+                            
+                            <div class="form-status" id="form-status"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>
+                &copy; 2026 Nozimjon Nazirov. 
+                <span class="lang-en">All Rights Reserved.</span>
+                <span class="lang-uz">Barcha huquqlar himoyalangan.</span>
+                <span class="lang-ru">Все права защищены.</span>
+            </p>
+            <p class="footer-tech">
+                <span class="lang-en">Designed for high-performance AI logistics modeling.</span>
+                <span class="lang-uz">Yuqori samarali sun'iy intellekt logistikasi modellari uchun ishlab chiqilgan.</span>
+                <span class="lang-ru">Разработано для высокопроизводительного моделирования ИИ в логистике.</span>
+            </p>
+        </div>
+    </footer>
+
+    <!-- INTERACTIVE PROJECT EXPANSION MODAL -->
+    <div class="modal-overlay" id="project-modal" onclick="closeProjectModal()">
+        <div class="modal-card glass-card" onclick="event.stopPropagation()">
+            <button class="modal-close" onclick="closeProjectModal()">&times;</button>
+            <div id="modal-project-content">
+                <!-- Dynamically filled by JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- INTERACTIVE LIGHTBOX IMAGE VIEWER MODAL -->
+    <div class="lightbox-overlay" id="lightbox-modal" onclick="closeLightbox()">
+        <button class="lightbox-close" onclick="closeLightbox()">&times;</button>
+        <div class="lightbox-content" onclick="event.stopPropagation()">
+            <img id="lightbox-image" src="" alt="Full view">
+            <div class="lightbox-caption" id="lightbox-caption">
+                <!-- Dynamically filled by JS -->
+            </div>
+            <a id="lightbox-download" href="" download class="btn btn-secondary lightbox-download-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
+                <span class="lang-en">Download Image</span>
+                <span class="lang-uz">Rasmni yuklab olish</span>
+                <span class="lang-ru">Скачать изображение</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- Scroll-to-Top Button -->
+    <button class="scroll-top-btn" id="scroll-top-btn" onclick="scrollToTop()" aria-label="Scroll to Top">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+    </button>
+
+    <!-- Primary Interaction Controller script -->
+    <script src="script.js"></script>
+</body>
+</html>
